@@ -1,0 +1,252 @@
+import type { OrderListItem, OrderDetail, OrderStatus, OrderStatusHistory, OrderItem } from '../../core/types';
+
+const orderStatuses: OrderStatus[] = ['pending', 'approved', 'rejected', 'in_progress', 'completed', 'draft'];
+
+const orderItems: OrderItem[][] = [
+  [
+    { id: '1', productName: 'Premium Widget', quantity: 2, unitPrice: 139986, totalPrice: 279972 },
+    { id: '2', productName: 'Standard Widget', quantity: 5, unitPrice: 69986, totalPrice: 349930 },
+  ],
+  [
+    { id: '3', productName: 'Deluxe Product', quantity: 1, unitPrice: 419986, totalPrice: 419986 },
+  ],
+  [
+    { id: '4', productName: 'Basic Service', quantity: 3, unitPrice: 111986, totalPrice: 335958 },
+    { id: '5', productName: 'Pro Service', quantity: 1, unitPrice: 209986, totalPrice: 209986 },
+  ],
+];
+
+export const mockOrders: OrderDetail[] = [
+  {
+    id: '1',
+    orderNumber: 'ORD-2024-001',
+    customerName: 'Ahmed Salem',
+    customerEmail: 'ahmed@example.com',
+    status: 'pending',
+    totalAmount: 629902,
+    currency: 'IQD',
+    createdAt: new Date('2024-12-24'),
+    updatedAt: new Date('2024-12-24'),
+    assignedTo: 'Omar Khalid',
+    items: orderItems[0],
+    shippingAddress: 'Al-Mansour District, Baghdad, Iraq',
+    billingAddress: 'Al-Mansour District, Baghdad, Iraq',
+    notes: 'Please deliver before New Year',
+    statusHistory: [
+      {
+        status: 'draft',
+        changedBy: '1',
+        changedByName: 'Ahmed Salem',
+        changedAt: new Date('2024-12-23'),
+      },
+      {
+        status: 'pending',
+        changedBy: '1',
+        changedByName: 'Ahmed Salem',
+        changedAt: new Date('2024-12-24'),
+        comment: 'Submitted for approval',
+      },
+    ],
+    comments: [
+  
+    ],
+    attachments: [],
+  },
+  {
+    id: '2',
+    orderNumber: 'ORD-2024-002',
+    customerName: 'Youssef Karim',
+    customerEmail: 'youssef@example.com',
+    status: 'approved',
+    totalAmount: 419986,
+    currency: 'IQD',
+    createdAt: new Date('2024-12-23'),
+    updatedAt: new Date('2024-12-24'),
+    assignedTo: 'Omar Khalid',
+    approvedBy: 'Mustafa Lutfy',
+    approvedAt: new Date('2024-12-24T08:00:00'),
+    items: orderItems[1],
+    shippingAddress: 'Karrada, Baghdad, Iraq',
+    billingAddress: 'Karrada, Baghdad, Iraq',
+    statusHistory: [
+      {
+        status: 'draft',
+        changedBy: '2',
+        changedByName: 'Youssef Karim',
+        changedAt: new Date('2024-12-22'),
+      },
+      {
+        status: 'pending',
+        changedBy: '2',
+        changedByName: 'Youssef Karim',
+        changedAt: new Date('2024-12-23'),
+      },
+      {
+        status: 'approved',
+        changedBy: '1',
+        changedByName: 'Mustafa Lutfy',
+        changedAt: new Date('2024-12-24T08:00:00'),
+        comment: 'Approved for processing',
+      },
+    ],
+    comments: [],
+    attachments: [],
+  },
+  {
+    id: '3',
+    orderNumber: 'ORD-2024-003',
+    customerName: 'Noor Mansour',
+    customerEmail: 'noor@example.com',
+    status: 'in_progress',
+    totalAmount: 545944,
+    currency: 'IQD',
+    createdAt: new Date('2024-12-20'),
+    updatedAt: new Date('2024-12-23'),
+    assignedTo: 'Fatima Al-Zahra',
+    approvedBy: 'Fatima Al-Zahra',
+    approvedAt: new Date('2024-12-21'),
+    items: orderItems[2],
+    shippingAddress: 'Najaf City Center, Najaf, Iraq',
+    billingAddress: 'Najaf City Center, Najaf, Iraq',
+    statusHistory: [
+      {
+        status: 'pending',
+        changedBy: '3',
+        changedByName: 'Noor Mansour',
+        changedAt: new Date('2024-12-20'),
+      },
+      {
+        status: 'approved',
+        changedBy: '2',
+        changedByName: 'Fatima Al-Zahra',
+        changedAt: new Date('2024-12-21'),
+      },
+      {
+        status: 'in_progress',
+        changedBy: '2',
+        changedByName: 'Fatima Al-Zahra',
+        changedAt: new Date('2024-12-23'),
+        comment: 'Started processing',
+      },
+    ],
+    comments: [
+      {
+        id: '2',
+        userId: '2',
+        userName: 'Fatima Al-Zahra',
+        userAvatar: 'https://i.pravatar.cc/150?img=5',
+        content: 'Processing order, estimated completion in 2 days',
+        createdAt: new Date('2024-12-23T14:00:00'),
+      },
+    ],
+    attachments: [],
+  },
+  {
+    id: '4',
+    orderNumber: 'ORD-2024-004',
+    customerName: 'Hassan Tariq',
+    customerEmail: 'hassan@example.com',
+    status: 'completed',
+    totalAmount: 839986,
+    currency: 'IQD',
+    createdAt: new Date('2024-12-15'),
+    updatedAt: new Date('2024-12-22'),
+    assignedTo: 'Omar Khalid',
+    approvedBy: 'Mustafa Lutfy',
+    approvedAt: new Date('2024-12-16'),
+    items: [
+      { id: '6', productName: 'Enterprise Package', quantity: 1, unitPrice: 839986, totalPrice: 839986 },
+    ],
+    shippingAddress: 'Erbil Downtown, Erbil, Iraq',
+    billingAddress: 'Erbil Downtown, Erbil, Iraq',
+    statusHistory: [
+      {
+        status: 'pending',
+        changedBy: '4',
+        changedByName: 'Hassan Tariq',
+        changedAt: new Date('2024-12-15'),
+      },
+      {
+        status: 'approved',
+        changedBy: '1',
+        changedByName: 'Mustafa Lutfy',
+        changedAt: new Date('2024-12-16'),
+      },
+      {
+        status: 'in_progress',
+        changedBy: '3',
+        changedByName: 'Omar Khalid',
+        changedAt: new Date('2024-12-18'),
+      },
+      {
+        status: 'completed',
+        changedBy: '3',
+        changedByName: 'Omar Khalid',
+        changedAt: new Date('2024-12-22'),
+        comment: 'Order fulfilled successfully',
+      },
+    ],
+    comments: [],
+    attachments: [],
+  },
+  {
+    id: '5',
+    orderNumber: 'ORD-2024-005',
+    customerName: 'Zainab Nasser',
+    customerEmail: 'zainab@example.com',
+    status: 'rejected',
+    totalAmount: 279986,
+    currency: 'IQD',
+    createdAt: new Date('2024-12-18'),
+    updatedAt: new Date('2024-12-19'),
+    rejectedBy: 'Fatima Al-Zahra',
+    rejectedAt: new Date('2024-12-19'),
+    rejectionReason: 'Insufficient documentation provided',
+    items: [
+      { id: '7', productName: 'Starter Kit', quantity: 1, unitPrice: 279986, totalPrice: 279986 },
+    ],
+    shippingAddress: 'Basra Corniche, Basra, Iraq',
+    billingAddress: 'Basra Corniche, Basra, Iraq',
+    statusHistory: [
+      {
+        status: 'pending',
+        changedBy: '5',
+        changedByName: 'Zainab Nasser',
+        changedAt: new Date('2024-12-18'),
+      },
+      {
+        status: 'rejected',
+        changedBy: '2',
+        changedByName: 'Fatima Al-Zahra',
+        changedAt: new Date('2024-12-19'),
+        comment: 'Insufficient documentation provided',
+      },
+    ],
+    comments: [
+      {
+        id: '3',
+        userId: '2',
+        userName: 'Fatima Al-Zahra',
+        userAvatar: 'https://i.pravatar.cc/150?img=5',
+        content: 'Please provide tax documents and resubmit',
+        createdAt: new Date('2024-12-19T11:00:00'),
+      },
+    ],
+    attachments: [],
+  },
+];
+
+export const getOrderListItems = (): OrderListItem[] => {
+  return mockOrders.map(order => ({
+    id: order.id,
+    orderNumber: order.orderNumber,
+    customerName: order.customerName,
+    customerEmail: order.customerEmail,
+    status: order.status,
+    totalAmount: order.totalAmount,
+    currency: order.currency,
+    createdAt: order.createdAt,
+    updatedAt: order.updatedAt,
+    assignedTo: order.assignedTo,
+  }));
+};

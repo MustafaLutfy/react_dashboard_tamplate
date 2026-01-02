@@ -1,0 +1,149 @@
+.settings-container {
+  width: 100%;
+}
+
+.settings-card {
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.settings-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: rgba(0, 0, 0, 0.85);
+}
+
+.settings-tabs :global(.ant-tabs) {
+  margin-bottom: 24px;
+}
+
+.settings-tabs :global(.ant-tabs-nav) {
+  border-bottom: 2px solid #f0f0f0;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.settings-tabs :global(.ant-tabs-tab) {
+  padding: 12px 0;
+  margin-right: 32px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none !important;
+  background: transparent;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.settings-tabs :global(.ant-tabs-tab:hover) {
+  color: #1890ff;
+}
+
+.settings-tabs :global(.ant-tabs-tab-active) {
+  color: #1890ff;
+}
+
+.settings-tabs :global(.ant-tabs-ink-bar) {
+  background: linear-gradient(90deg, #1890ff, #52c41a);
+  height: 3px;
+  border-radius: 1.5px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.settings-tab-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.settings-tab-icon {
+  font-size: 16px;
+  transition: transform 0.3s ease;
+}
+
+.settings-tabs :global(.ant-tabs-tab-active) .settings-tab-icon {
+  transform: scale(1.1);
+}
+
+.settings-content {
+  padding-top: 12px;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Dark mode support */
+[data-theme='dark'] .settings-title {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+[data-theme='dark'] .settings-tabs :global(.ant-tabs-nav) {
+  border-bottom-color: #434343;
+}
+
+[data-theme='dark'] .settings-tabs :global(.ant-tabs-tab) {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+[data-theme='dark'] .settings-tabs :global(.ant-tabs-tab:hover) {
+  color: #177ddc;
+}
+
+[data-theme='dark'] .settings-tabs :global(.ant-tabs-tab-active) {
+  color: #177ddc;
+}
+
+[data-theme='dark'] .settings-tabs :global(.ant-tabs-ink-bar) {
+  background: linear-gradient(90deg, #177ddc, #45b649);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .settings-title {
+    font-size: 20px;
+  }
+
+  .settings-tabs :global(.ant-tabs-tab) {
+    padding: 10px 0;
+    margin-right: 16px;
+    font-size: 13px;
+  }
+
+  .settings-tab-label {
+    gap: 6px;
+  }
+
+  .settings-tab-icon {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 576px) {
+  .settings-title {
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+
+  .settings-tabs :global(.ant-tabs-tab) {
+    padding: 8px 0;
+    margin-right: 12px;
+    font-size: 12px;
+  }
+
+  .settings-tab-label {
+    gap: 4px;
+  }
+
+  .settings-tab-icon {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,57 @@
+import type { Notification } from '../../core/types';
+
+export const mockNotifications: Notification[] = [
+  {
+    id: '1',
+    title: 'New Order Received',
+    message: 'Order #ORD-2024-001 has been submitted and is pending approval',
+    type: 'info',
+    read: false,
+    actionUrl: '/orders/1',
+    createdAt: new Date('2024-12-24T11:30:00'),
+  },
+  {
+    id: '2',
+    title: 'Order Approved',
+    message: 'Order #ORD-2024-002 has been approved successfully',
+    type: 'success',
+    read: false,
+    actionUrl: '/orders/2',
+    createdAt: new Date('2024-12-24T10:00:00'),
+  },
+  {
+    id: '3',
+    title: 'New User Registration',
+    message: 'A new user Mustafa Ibrahim has registered',
+    type: 'info',
+    read: true,
+    actionUrl: '/users/5',
+    createdAt: new Date('2024-12-24T08:45:00'),
+  },
+  {
+    id: '4',
+    title: 'System Update',
+    message: 'System maintenance scheduled for tomorrow at 2 AM',
+    type: 'warning',
+    read: true,
+    createdAt: new Date('2024-12-23T16:00:00'),
+  },
+  {
+    id: '5',
+    title: 'Order Rejected',
+    message: 'Order #ORD-2024-005 has been rejected due to missing documentation',
+    type: 'error',
+    read: true,
+    actionUrl: '/orders/5',
+    createdAt: new Date('2024-12-19T11:00:00'),
+  },
+  {
+    id: '6',
+    title: 'New Comment',
+    message: 'Omar Khalid commented on order #ORD-2024-001',
+    type: 'info',
+    read: true,
+    actionUrl: '/orders/1',
+    createdAt: new Date('2024-12-24T10:30:00'),
+  },
+];

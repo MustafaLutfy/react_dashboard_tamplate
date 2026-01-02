@@ -1,0 +1,392 @@
+/* ============================================
+   MODERN BUTTON DESIGN SYSTEM
+   ============================================ */
+
+/* Base Button Styles */
+.ant-btn {
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: none;
+  padding: 8px 16px;
+  height: 36px;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Primary Button */
+.ant-btn-primary {
+  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(24, 144, 255, 0.3);
+}
+
+.ant-btn-primary:hover {
+  background: linear-gradient(135deg, #40a9ff 0%, #1890ff 100%);
+  box-shadow: 0 4px 16px rgba(24, 144, 255, 0.4);
+  transform: translateY(-2px);
+}
+
+.ant-btn-primary:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(24, 144, 255, 0.3);
+}
+
+.ant-btn-primary:disabled {
+  background: linear-gradient(135deg, #d9d9d9 0%, #bfbfbf 100%);
+  color: rgba(0, 0, 0, 0.25);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.ant-btn-primary:disabled:hover {
+  transform: none;
+}
+
+/* Default Button */
+.ant-btn-default {
+  background: #fff;
+  color: rgba(0, 0, 0, 0.85);
+  border: 1px solid #d9d9d9;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.ant-btn-default:hover {
+  color: #40a9ff;
+  border-color: #40a9ff;
+  box-shadow: 0 2px 8px rgba(24, 144, 255, 0.15);
+  transform: translateY(-1px);
+}
+
+.ant-btn-default:active {
+  color: #096dd9;
+  border-color: #096dd9;
+  transform: translateY(0);
+}
+
+.ant-btn-default:disabled {
+  color: rgba(0, 0, 0, 0.25);
+  border-color: #d9d9d9;
+  background: #fafafa;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+/* Text/Link Button */
+.ant-btn-text,
+.ant-btn-link {
+  background: transparent;
+  color: #1890ff;
+  border: none;
+  box-shadow: none;
+}
+
+.ant-btn-text:hover,
+.ant-btn-link:hover {
+  color: #40a9ff;
+  background: rgba(24, 144, 255, 0.08);
+}
+
+.ant-btn-text:active,
+.ant-btn-link:active {
+  color: #096dd9;
+  background: rgba(24, 144, 255, 0.15);
+}
+
+.ant-btn-text:disabled,
+.ant-btn-link:disabled {
+  color: rgba(0, 0, 0, 0.25);
+  background: transparent;
+  cursor: not-allowed;
+}
+
+/* Danger Button */
+.ant-btn-primary.ant-btn-dangerous {
+  background: linear-gradient(135deg, #ff4d4f 0%, #f5222d 100%);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(255, 77, 79, 0.3);
+}
+
+.ant-btn-primary.ant-btn-dangerous:hover {
+  background: linear-gradient(135deg, #ff7875 0%, #ff4d4f 100%);
+  box-shadow: 0 4px 16px rgba(255, 77, 79, 0.4);
+  transform: translateY(-2px);
+}
+
+.ant-btn-primary.ant-btn-dangerous:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(255, 77, 79, 0.3);
+}
+
+.ant-btn-link.ant-btn-dangerous {
+  color: #ff4d4f;
+}
+
+.ant-btn-link.ant-btn-dangerous:hover {
+  color: #ff7875;
+  background: rgba(255, 77, 79, 0.08);
+}
+
+.ant-btn-link.ant-btn-dangerous:active {
+  color: #d9363e;
+  background: rgba(255, 77, 79, 0.15);
+}
+
+/* Dashed Button */
+.ant-btn-dashed {
+  background: #fff;
+  color: rgba(0, 0, 0, 0.85);
+  border: 1px dashed #d9d9d9;
+}
+
+.ant-btn-dashed:hover {
+  color: #40a9ff;
+  border-color: #40a9ff;
+  box-shadow: 0 2px 8px rgba(24, 144, 255, 0.15);
+}
+
+.ant-btn-dashed:active {
+  color: #096dd9;
+  border-color: #096dd9;
+}
+
+/* Button Sizes */
+.ant-btn-lg {
+  padding: 10px 24px;
+  height: 40px;
+  font-size: 16px;
+  border-radius: 8px;
+}
+
+.ant-btn-sm {
+  padding: 4px 12px;
+  height: 28px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+/* Icon Button */
+.ant-btn-icon-only {
+  width: 36px;
+  padding: 0;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+.ant-btn-lg.ant-btn-icon-only {
+  width: 40px;
+}
+
+.ant-btn-sm.ant-btn-icon-only {
+  width: 28px;
+}
+
+/* Block Button */
+.ant-btn-block {
+  width: 100%;
+}
+
+/* Button Loading State */
+.ant-btn-loading::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 8px;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* Button Group */
+.ant-btn-group {
+  display: inline-flex;
+  gap: 0;
+}
+
+.ant-btn-group .ant-btn {
+  border-radius: 0;
+}
+
+.ant-btn-group .ant-btn:first-child {
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+.ant-btn-group .ant-btn:last-child {
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+/* Ripple Effect */
+.ant-btn::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.ant-btn:active::before {
+  animation: ripple 0.6s ease-out;
+}
+
+@keyframes ripple {
+  0% {
+    width: 0;
+    height: 0;
+    opacity: 1;
+  }
+  100% {
+    width: 300px;
+    height: 300px;
+    opacity: 0;
+  }
+}
+
+/* Dark Mode Support */
+[data-theme='dark'] .ant-btn-default {
+  background: #1f1f1f;
+  color: rgba(255, 255, 255, 0.85);
+  border-color: #434343;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+}
+
+[data-theme='dark'] .ant-btn-default:hover {
+  color: #177ddc;
+  border-color: #177ddc;
+  box-shadow: 0 2px 8px rgba(23, 125, 220, 0.15);
+}
+
+[data-theme='dark'] .ant-btn-default:active {
+  color: #1890ff;
+  border-color: #1890ff;
+}
+
+[data-theme='dark'] .ant-btn-text,
+[data-theme='dark'] .ant-btn-link {
+  color: #177ddc;
+}
+
+[data-theme='dark'] .ant-btn-text:hover,
+[data-theme='dark'] .ant-btn-link:hover {
+  color: #1890ff;
+  background: rgba(23, 125, 220, 0.08);
+}
+
+[data-theme='dark'] .ant-btn-text:active,
+[data-theme='dark'] .ant-btn-link:active {
+  color: #1890ff;
+  background: rgba(23, 125, 220, 0.15);
+}
+
+[data-theme='dark'] .ant-btn-dashed {
+  background: #141414;
+  color: rgba(255, 255, 255, 0.85);
+  border-color: #434343;
+}
+
+[data-theme='dark'] .ant-btn-dashed:hover {
+  color: #177ddc;
+  border-color: #177ddc;
+}
+
+[data-theme='dark'] .ant-btn-dashed:active {
+  color: #1890ff;
+  border-color: #1890ff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .ant-btn {
+    padding: 6px 12px;
+    height: 32px;
+    font-size: 13px;
+  }
+
+  .ant-btn-lg {
+    padding: 8px 16px;
+    height: 36px;
+    font-size: 14px;
+  }
+
+  .ant-btn-sm {
+    padding: 4px 8px;
+    height: 24px;
+    font-size: 11px;
+  }
+
+  .ant-btn-icon-only {
+    width: 32px;
+  }
+
+  .ant-btn-lg.ant-btn-icon-only {
+    width: 36px;
+  }
+
+  .ant-btn-sm.ant-btn-icon-only {
+    width: 24px;
+  }
+}
+
+@media (max-width: 576px) {
+  .ant-btn {
+    padding: 4px 8px;
+    height: 28px;
+    font-size: 12px;
+    gap: 4px;
+  }
+
+  .ant-btn-lg {
+    padding: 6px 12px;
+    height: 32px;
+    font-size: 13px;
+  }
+
+  .ant-btn-sm {
+    padding: 2px 6px;
+    height: 22px;
+    font-size: 10px;
+  }
+}
+
+/* Utility Classes */
+.btn-success {
+  background: linear-gradient(135deg, #52c41a 0%, #389e0d 100%);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(82, 196, 26, 0.3);
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #73d13d 0%, #52c41a 100%);
+  box-shadow: 0 4px 16px rgba(82, 196, 26, 0.4);
+  transform: translateY(-2px);
+}
+
+.btn-warning {
+  background: linear-gradient(135deg, #faad14 0%, #d48806 100%);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(250, 173, 20, 0.3);
+}
+
+.btn-warning:hover {
+  background: linear-gradient(135deg, #fbc53d 0%, #faad14 100%);
+  box-shadow: 0 4px 16px rgba(250, 173, 20, 0.4);
+  transform: translateY(-2px);
+}

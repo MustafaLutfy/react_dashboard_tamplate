@@ -1,0 +1,322 @@
+/* Modern Datatable Styles */
+.datatable-container {
+  width: 100%;
+}
+
+.datatable-card {
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: 1px solid #f0f0f0;
+}
+
+.datatable-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.datatable-header h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.85);
+  margin: 0;
+}
+
+.datatable-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.datatable-search-input {
+  border-radius: 8px;
+  border: 1px solid #d9d9d9;
+  transition: all 0.3s ease;
+}
+
+.datatable-search-input:hover {
+  border-color: #40a9ff;
+}
+
+.datatable-search-input:focus-within {
+  border-color: #1890ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.1);
+}
+
+.datatable-filter-select {
+  border-radius: 8px;
+}
+
+.datatable-filter-select :global(.ant-select-selector) {
+  border-radius: 8px;
+  border: 1px solid #d9d9d9;
+  transition: all 0.3s ease;
+}
+
+.datatable-filter-select :global(.ant-select-focused) .ant-select-selector {
+  border-color: #1890ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.1);
+}
+
+/* Table Styling */
+.datatable-wrapper {
+  overflow-x: auto;
+}
+
+.datatable-wrapper :global(.ant-table) {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.datatable-wrapper :global(.ant-table-thead > tr > th) {
+  background: linear-gradient(180deg, #fafafa 0%, #f5f5f5 100%);
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.85);
+  border-bottom: 2px solid #f0f0f0;
+  padding: 16px 12px;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+
+.datatable-wrapper :global(.ant-table-thead > tr > th .ant-table-column-title) {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.datatable-wrapper :global(.ant-table-tbody > tr) {
+  transition: all 0.3s ease;
+  height: 56px;
+}
+
+.datatable-wrapper :global(.ant-table-tbody > tr:hover) {
+  background-color: #f9f9f9;
+}
+
+.datatable-wrapper :global(.ant-table-tbody > tr > td) {
+  padding: 16px 12px;
+  color: rgba(0, 0, 0, 0.85);
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+.datatable-wrapper :global(.ant-table-cell-row-hover) {
+  background-color: transparent;
+}
+
+.datatable-wrapper :global(.ant-table-pagination) {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #f0f0f0;
+}
+
+/* Status Tag Styling */
+.datatable-status-tag {
+  border-radius: 20px;
+  font-weight: 500;
+  padding: 4px 12px;
+  font-size: 12px;
+  letter-spacing: 0.3px;
+}
+
+/* Action Buttons */
+.datatable-actions :global(.ant-btn) {
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.datatable-actions :global(.ant-btn-link) {
+  padding: 4px 8px;
+  height: auto;
+  font-weight: 500;
+}
+
+.datatable-actions :global(.ant-btn-link:hover) {
+  transform: translateY(-2px);
+}
+
+.datatable-actions :global(.ant-btn-link-danger) {
+  color: #ff4d4f;
+}
+
+.datatable-actions :global(.ant-btn-link-danger:hover) {
+  color: #ff7875;
+}
+
+/* Field Styling */
+.datatable-field-strong {
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.85);
+}
+
+.datatable-field-secondary {
+  font-size: 12px;
+  color: #8c8c8c;
+}
+
+.datatable-field-email {
+  color: #1890ff;
+}
+
+.datatable-field-unassigned {
+  color: #8c8c8c;
+  font-style: italic;
+}
+
+/* Empty State */
+.datatable-wrapper :global(.ant-empty) {
+  padding: 40px 20px;
+}
+
+.datatable-wrapper :global(.ant-empty-description) {
+  color: #8c8c8c;
+}
+
+/* Loading State */
+.datatable-wrapper :global(.ant-spin) {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+/* Dark Mode Support */
+[data-theme='dark'] .datatable-header h2 {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+[data-theme='dark'] .datatable-card {
+  border-color: #434343;
+  background: #141414;
+}
+
+[data-theme='dark'] .datatable-search-input {
+  border-color: #434343;
+  background: #1f1f1f;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+[data-theme='dark'] .datatable-search-input:hover {
+  border-color: #177ddc;
+}
+
+[data-theme='dark'] .datatable-search-input:focus-within {
+  border-color: #177ddc;
+  box-shadow: 0 0 0 2px rgba(23, 125, 220, 0.1);
+}
+
+[data-theme='dark'] .datatable-filter-select :global(.ant-select-selector) {
+  border-color: #434343;
+  background: #1f1f1f;
+}
+
+[data-theme='dark'] .datatable-wrapper :global(.ant-table) {
+  background: #141414;
+}
+
+[data-theme='dark'] .datatable-wrapper :global(.ant-table-thead > tr > th) {
+  background: linear-gradient(180deg, #1f1f1f 0%, #262626 100%);
+  color: rgba(255, 255, 255, 0.85);
+  border-bottom-color: #434343;
+}
+
+[data-theme='dark'] .datatable-wrapper :global(.ant-table-tbody > tr) {
+  background: #141414;
+}
+
+[data-theme='dark'] .datatable-wrapper :global(.ant-table-tbody > tr:hover) {
+  background-color: #1f1f1f;
+}
+
+[data-theme='dark'] .datatable-wrapper :global(.ant-table-tbody > tr > td) {
+  color: rgba(255, 255, 255, 0.85);
+  border-bottom-color: #262626;
+}
+
+[data-theme='dark'] .datatable-field-secondary {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+[data-theme='dark'] .datatable-field-unassigned {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .datatable-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .datatable-header h2 {
+    width: 100%;
+  }
+
+  .datatable-filters {
+    width: 100%;
+  }
+
+  .datatable-search-input {
+    width: 100%;
+    flex: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .datatable-header h2 {
+    font-size: 20px;
+  }
+
+  .datatable-filters {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .datatable-filter-select {
+    width: 100%;
+  }
+
+  .datatable-wrapper :global(.ant-table-thead > tr > th) {
+    padding: 12px 8px;
+    font-size: 12px;
+  }
+
+  .datatable-wrapper :global(.ant-table-tbody > tr > td) {
+    padding: 12px 8px;
+    font-size: 13px;
+  }
+
+  .datatable-wrapper :global(.ant-table-tbody > tr) {
+    height: auto;
+  }
+
+  .datatable-field-secondary {
+    display: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .datatable-header h2 {
+    font-size: 18px;
+  }
+
+  .datatable-wrapper :global(.ant-table-thead > tr > th) {
+    padding: 8px 4px;
+    font-size: 11px;
+  }
+
+  .datatable-wrapper :global(.ant-table-tbody > tr > td) {
+    padding: 8px 4px;
+    font-size: 12px;
+  }
+
+  .datatable-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+}

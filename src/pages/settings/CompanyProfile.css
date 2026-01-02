@@ -1,0 +1,127 @@
+.company-profile-container {
+  width: 100%;
+}
+
+.company-profile-form {
+  max-width: 900px;
+}
+
+.company-profile-form :global(.ant-form-item) {
+  margin-bottom: 24px;
+}
+
+.company-profile-form :global(.ant-form-item-label > label) {
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.85);
+  font-size: 14px;
+}
+
+.company-profile-form :global(.ant-input),
+.company-profile-form :global(.ant-input-number),
+.company-profile-form :global(.ant-input-textarea > textarea) {
+  border-radius: 6px;
+  border: 1px solid #d9d9d9;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.company-profile-form :global(.ant-input:hover),
+.company-profile-form :global(.ant-input-number:hover),
+.company-profile-form :global(.ant-input-textarea:hover > textarea) {
+  border-color: #40a9ff;
+}
+
+.company-profile-form :global(.ant-input:focus),
+.company-profile-form :global(.ant-input-number:focus),
+.company-profile-form :global(.ant-input-textarea:focus-within > textarea) {
+  border-color: #1890ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.1);
+}
+
+.company-profile-form :global(.ant-input-number) {
+  width: 100%;
+}
+
+.company-profile-form :global(.ant-upload) {
+  margin-top: 8px;
+}
+
+.company-profile-form :global(.ant-btn-primary) {
+  border-radius: 6px;
+  font-weight: 500;
+  padding: 8px 24px;
+  height: 36px;
+  transition: all 0.3s ease;
+}
+
+.company-profile-form :global(.ant-btn-primary:hover) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.3);
+}
+
+.company-profile-form :global(.ant-btn-primary:active) {
+  transform: translateY(0);
+}
+
+/* Dark mode support */
+[data-theme='dark'] .company-profile-form :global(.ant-form-item-label > label) {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+[data-theme='dark'] .company-profile-form :global(.ant-input),
+[data-theme='dark'] .company-profile-form :global(.ant-input-number),
+[data-theme='dark'] .company-profile-form :global(.ant-input-textarea > textarea) {
+  background-color: #1f1f1f;
+  color: rgba(255, 255, 255, 0.85);
+  border-color: #434343;
+}
+
+[data-theme='dark'] .company-profile-form :global(.ant-input:hover),
+[data-theme='dark'] .company-profile-form :global(.ant-input-number:hover),
+[data-theme='dark'] .company-profile-form :global(.ant-input-textarea:hover > textarea) {
+  border-color: #177ddc;
+}
+
+[data-theme='dark'] .company-profile-form :global(.ant-input:focus),
+[data-theme='dark'] .company-profile-form :global(.ant-input-number:focus),
+[data-theme='dark'] .company-profile-form :global(.ant-input-textarea:focus-within > textarea) {
+  border-color: #177ddc;
+  box-shadow: 0 0 0 2px rgba(23, 125, 220, 0.1);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .company-profile-form :global(.ant-form-item) {
+    margin-bottom: 20px;
+  }
+
+  .company-profile-form :global(.ant-form-item-label > label) {
+    font-size: 13px;
+  }
+
+  .company-profile-form :global(.ant-input),
+  .company-profile-form :global(.ant-input-number),
+  .company-profile-form :global(.ant-input-textarea > textarea) {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 576px) {
+  .company-profile-form :global(.ant-form-item) {
+    margin-bottom: 16px;
+  }
+
+  .company-profile-form :global(.ant-form-item-label > label) {
+    font-size: 12px;
+  }
+
+  .company-profile-form :global(.ant-input),
+  .company-profile-form :global(.ant-input-number),
+  .company-profile-form :global(.ant-input-textarea > textarea) {
+    font-size: 12px;
+  }
+
+  .company-profile-form :global(.ant-btn-primary) {
+    width: 100%;
+  }
+}
